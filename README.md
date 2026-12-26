@@ -24,21 +24,29 @@ L'obiettivo è rendere il gioco più accessibile a chi preferisce giocare in ita
 
 **[Vai all'ultima Release e scarica la patch italiana](https://github.com/Mancussso/RadicalRedItaliano/releases/latest)**
 
-> [!NOTE]
-> Finché non viene pubblicata la prima Release, il pulsante potrebbe non mostrare alcun download. Nelle Releases saranno indicati la versione di Radical Red supportata, il formato della patch e le eventuali istruzioni aggiuntive.
+La prima patch è compatibile con **Radical Red 4.1.0 in inglese** ed è distribuita in formato **BPS**.
 
 **Viene distribuita soltanto una patch di traduzione: nessuna ROM completa o pre-patchata.**
 
 ## 🛠️ Come installare la traduzione
 
-1. Procurati legalmente una copia pulita e compatibile di **Pokémon FireRed (USA, versione 1.0)**.
-2. Consulta le note della [Release italiana](https://github.com/Mancussso/RadicalRedItaliano/releases/latest) per conoscere la versione esatta di Radical Red richiesta e l'ordine di applicazione delle patch.
-3. Se richiesto dalle note, applica prima la **patch originale di Radical Red** tramite il [patcher ufficiale](https://patch.radicalred.net/).
-4. Applica la **patch italiana** alla base specificata nelle note della Release, utilizzando uno strumento compatibile con il formato distribuito.
-5. Avvia la ROM risultante nel tuo emulatore GBA.
+1. Procurati legalmente una copia di Pokémon FireRed compatibile con Radical Red.
+2. Se non hai già **Radical Red 4.1.0 in inglese**, applica la patch originale seguendo le istruzioni degli sviluppatori tramite il [patcher ufficiale](https://patch.radicalred.net/).
+3. Scarica la patch italiana `RadicalRed-ITA 4.1.0.bps` dalle [Releases](https://github.com/Mancussso/RadicalRedItaliano/releases/latest).
+4. Utilizza un patcher compatibile con il formato BPS, selezionando la ROM **Radical Red 4.1.0 inglese** come file di partenza e la patch italiana come patch da applicare.
+5. Salva il file risultante in formato `.gba` e aprilo nel tuo emulatore.
 
-> [!WARNING]
-> **Non applicare patch a caso.** Il file di partenza richiesto dalla traduzione (FireRed pulito oppure Radical Red già patchato) dipende da come è stata creata la patch italiana. **L'ordine definitivo va verificato e comunicato nella prima Release.** Conserva sempre un backup della ROM originale e dei tuoi salvataggi.
+> [!IMPORTANT]
+> **La patch italiana NON va applicata direttamente a Pokémon FireRed.** È necessario utilizzare Radical Red 4.1.0 in inglese, senza ulteriori modifiche. Conserva un backup della ROM originale e dei salvataggi.
+
+### Controllo di compatibilità
+
+| File | CRC32 |
+|---|---|
+| Radical Red 4.1.0 inglese (ROM richiesta) | `FBA55DD8` |
+| Radical Red 4.1.0 italiano (ROM risultante) | `ADF56E69` |
+
+I CRC32 sono quelli inclusi nella patch BPS.
 
 ## 🤖 Trasparenza sull'uso dell'IA
 
