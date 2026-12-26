@@ -1,0 +1,35 @@
+name: "🐛 Segnalazione errore di traduzione"
+description: "Segnala testi sbagliati, incompleti o problemi nella traduzione italiana."
+title: "[Traduzione] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione! Non allegare ROM o altri file di gioco protetti da copyright.
+  - type: input
+    id: version
+    attributes:
+      label: Versione della patch italiana
+      placeholder: "Es. v1.0"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Dove si trova il problema?
+      placeholder: "Es. dialogo di un allenatore, menu delle mosse..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Descrizione dell'errore
+      description: "Riporta il testo scorretto e, se puoi, la traduzione corretta."
+    validations:
+      required: true
+  - type: textarea
+    id: images
+    attributes:
+      label: Screenshot o dettagli aggiuntivi
+      description: "Puoi trascinare qui uno screenshot, senza allegare ROM."
