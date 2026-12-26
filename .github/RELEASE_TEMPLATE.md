@@ -1,25 +1,28 @@
-# 🇮🇹 Radical Red — Patch italiana [VERSIONE]
+# 🇮🇹 Radical Red 4.1.0 — Traduzione italiana
 
-> Patch amatoriale realizzata con il supporto dell'intelligenza artificiale. Non è una traduzione ufficiale o interamente verificata.
+Prima pubblicazione della traduzione italiana amatoriale di Pokémon Radical Red, realizzata con il supporto dell'intelligenza artificiale.
 
 ## Compatibilità
-- Versione di **Radical Red** richiesta: **[SPECIFICARE]**
-- File base su cui applicare **questa patch italiana**: **[FireRed USA 1.0 pulito / Radical Red già patchato — SPECIFICARE]**
-- Formato patch: **[SPECIFICARE, es. .ups/.bps]**
+
+- **ROM di partenza:** Radical Red 4.1.0 in inglese (.gba)
+- **Patch:** `RadicalRed-ITA 4.1.0.bps`
+- **Formato:** BPS
+- **CRC32 della ROM inglese:** `FBA55DD8`
+- **CRC32 della ROM italiana risultante:** `ADF56E69`
 
 ## Installazione
-1. Utilizza una copia legalmente ottenuta e compatibile del gioco di base.
-2. **[INSERIRE ORDINE ESATTO DELLE PATCH E STRUMENTO COMPATIBILE]**
-3. Avvia il file risultante su un emulatore GBA.
 
-## Modifiche
-- [Elencare correzioni o aggiunte]
+1. Scarica la patch BPS allegata alla Release.
+2. Apri un patcher compatibile con il formato BPS.
+3. Seleziona Radical Red 4.1.0 in inglese come ROM di partenza e la patch italiana come file da applicare.
+4. Applica la patch e avvia il file .gba ottenuto in un emulatore.
 
-## Problemi noti
-- La traduzione è stata assistita dall'IA e può contenere imprecisioni.
-- [Aggiungere problemi verificati]
+**Non applicare questa patch direttamente a Pokémon FireRed o a versioni diverse di Radical Red.**
 
-**Non distribuire ROM complete o già patchate.**
+## Note sulla traduzione
 
-Gioco originale: https://www.pokecommunity.com/threads/437688/  
-Patcher originale: https://patch.radicalred.net/
+La traduzione è stata realizzata con il supporto dell'IA e può contenere errori, testi incompleti o problemi di visualizzazione. Segnala eventuali problemi nelle [Issues](https://github.com/Mancussso/RadicalRedItaliano/issues).
+
+Tutti i crediti per Radical Red spettano agli autori originali. [Progetto originale](https://www.pokecommunity.com/threads/437688/).
+
+Viene distribuita solo la patch, non il gioco completo.
