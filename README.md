@@ -24,7 +24,7 @@ L'obiettivo è rendere il gioco più accessibile a chi preferisce giocare in ita
 
 **[Vai all'ultima Release e scarica la patch italiana](https://github.com/Mancussso/RadicalRedItaliano/releases/latest)**
 
-La prima patch è compatibile con **Radical Red 4.1.0 in inglese** ed è distribuita in formato **BPS**.
+La patch italiana è compatibile con **Radical Red 4.1.0 in inglese** ed è distribuita in formato **BPS**.
 
 **Viene distribuita soltanto una patch di traduzione: nessuna ROM completa o pre-patchata.**
 
@@ -32,21 +32,29 @@ La prima patch è compatibile con **Radical Red 4.1.0 in inglese** ed è distrib
 
 1. Procurati legalmente una copia di Pokémon FireRed compatibile con Radical Red.
 2. Se non hai già **Radical Red 4.1.0 in inglese**, applica la patch originale seguendo le istruzioni degli sviluppatori tramite il [patcher ufficiale](https://patch.radicalred.net/).
-3. Scarica la patch italiana `RadicalRed-ITA 4.1.0.bps` dalle [Releases](https://github.com/Mancussso/RadicalRedItaliano/releases/latest).
+3. Scarica la patch italiana indicata nella sezione qui sotto dalle [Releases](https://github.com/Mancussso/RadicalRedItaliano/releases/latest).
 4. Utilizza un patcher compatibile con il formato BPS, selezionando la ROM **Radical Red 4.1.0 inglese** come file di partenza e la patch italiana come patch da applicare.
 5. Salva il file risultante in formato `.gba` e aprilo nel tuo emulatore.
 
 > [!IMPORTANT]
 > **La patch italiana NON va applicata direttamente a Pokémon FireRed.** È necessario utilizzare Radical Red 4.1.0 in inglese, senza ulteriori modifiche. Conserva un backup della ROM originale e dei salvataggi.
 
+<!-- release-metadata:start -->
+### Ultima Release stabile
+
+**Versione della traduzione:** `v4.1.0-ITA_2`
+
+**Nome della patch:** `RadicalRed-ITA.4.1.0.v2.bps`
+
 ### Controllo di compatibilità
 
 | File | CRC32 |
 |---|---|
-| Radical Red 4.1.0 inglese (ROM richiesta) | `FBA55DD8` |
-| Radical Red 4.1.0 italiano (ROM risultante) | `ADF56E69` |
+| ROM inglese richiesta | `FBA55DD8` |
+| ROM italiana risultante | `F8B31971` |
 
-I CRC32 sono quelli inclusi nella patch BPS.
+I CRC32 sono estratti automaticamente dalla patch BPS dell'ultima Release stabile.
+<!-- release-metadata:end -->
 
 ## 🤖 Trasparenza sull'uso dell'IA
 
