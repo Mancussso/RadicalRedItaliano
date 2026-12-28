@@ -44,14 +44,14 @@ La patch italiana è compatibile con **Radical Red 4.1.0 in inglese** ed è dist
 
 **Versione della traduzione:** `v4.1.0-ITA`
 
-**Nome della patch:** `RadicalRed-ITA.4.1.0.bps`
+**Nome della patch:** `RadicalRedITA.bps`
 
 ### Controllo di compatibilità
 
 | File | CRC32 |
 |---|---|
 | ROM inglese richiesta | `FBA55DD8` |
-| ROM italiana risultante | `ADF56E69` |
+| ROM italiana risultante | `78D2B9B4` |
 
 I CRC32 sono estratti automaticamente dalla patch BPS dell'ultima Release stabile.
 <!-- release-metadata:end -->
