@@ -42,16 +42,16 @@ La patch italiana è compatibile con **Radical Red 4.1.0 in inglese** ed è dist
 <!-- release-metadata:start -->
 ### Ultima Release stabile
 
-**Versione della traduzione:** `v4.1.0-ITA2`
+**Versione della traduzione:** `v4.1.0-ITA3`
 
-**Nome della patch:** `RadicalRedItaV2.bps`
+**Nome della patch:** `RadicalRedITA_mancsss.bps`
 
 ### Controllo di compatibilità
 
 | File | CRC32 |
 |---|---|
 | ROM inglese richiesta | `FBA55DD8` |
-| ROM italiana risultante | `BF0A23F9` |
+| ROM italiana risultante | `D460F40A` |
 
 I CRC32 sono estratti automaticamente dalla patch BPS dell'ultima Release stabile.
 <!-- release-metadata:end -->
